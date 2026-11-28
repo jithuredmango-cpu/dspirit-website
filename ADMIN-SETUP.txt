@@ -1,0 +1,25 @@
+STUDIO PORTFOLIO — CMS / ADMIN SETUP
+======================================
+Admin URL: /admin/
+CMS: Decap CMS (static-site editor)
+
+WHAT IT CAN EDIT
+- Portfolio entries: title, category, service/type, description, image, alt text, sort order
+- Services: title, summary, details, sort order
+- Clients: name, logo, optional website link, sort order
+- Website SEO/contact settings: studio name, SEO title/description, email, phone, location, socials
+
+IMPORTANT SECURITY / HOSTING NOTE
+This static site does not include a private password-only server. Do not add a password to a front-end HTML file; it can be bypassed and exposes credentials.
+The CMS uses GitHub authentication and writes content changes to this website repository. Configure the repository name in admin/config.yml and set up GitHub OAuth for Decap CMS before deployment. The authentication endpoint/provider depends on your hosting platform; this is a required setup step and cannot be safely guessed without your host/repository details.
+
+
+SETUP
+1. Put the website folder in a GitHub repository and push it to the main branch.
+2. Edit admin/config.yml and replace YOUR-GITHUB-USERNAME/YOUR-WEBSITE-REPOSITORY with your repository.
+3. Replace YOUR-WEBSITE-DOMAIN with your actual deployed domain.
+4. Set up a supported Decap CMS GitHub OAuth provider for the chosen hosting platform. Follow the current Decap CMS docs for the host/provider; do not expose an OAuth client secret in browser code.
+5. Deploy the site. Open https://YOUR-WEBSITE-DOMAIN/admin/ and sign in with the authorized account.
+6. Upload images through Portfolio Projects or Client Logos. Save/publish the content commit; your host will redeploy if connected to Git.
+
+This is a CMS starter integration, not a live authenticated admin yet. Repository and OAuth configuration must be completed first.

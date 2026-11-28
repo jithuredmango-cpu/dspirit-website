@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "title": "Good Things, Made Better",
+      "category": "identity",
+      "type": "Brand identity · Packaging",
+      "description": "A considered identity system designed to bring clarity and warmth to everyday essentials.",
+      "image": "",
+      "alt": "",
+      "order": 1
+    },
+    {
+      "title": "Pure by Nature",
+      "category": "packaging",
+      "type": "Packaging · Art direction",
+      "description": "Natural ingredients, a clean visual language and a confident shelf presence.",
+      "image": "",
+      "alt": "",
+      "order": 2
+    },
+    {
+      "title": "More Life",
+      "category": "campaign",
+      "type": "Campaign · Visual identity",
+      "description": "A bright, optimistic campaign built around playful typography and a simple visual hook.",
+      "image": "",
+      "alt": "",
+      "order": 3
+    },
+    {
+      "title": "Field Notes",
+      "category": "identity",
+      "type": "Branding · Print",
+      "description": "A restrained identity with tactile cues and a contemporary editorial tone.",
+      "image": "",
+      "alt": "",
+      "order": 4
+    },
+    {
+      "title": "Make It Matter",
+      "category": "digital",
+      "type": "Strategy · Identity · Digital",
+      "description": "A digital-first brand system with bold contrast, adaptable components and a clear voice.",
+      "image": "",
+      "alt": "",
+      "order": 5
+    },
+    {
+      "title": "Good Ideas Club",
+      "category": "identity",
+      "type": "Identity · Packaging",
+      "description": "An expressive identity that turns a simple name into a flexible visual playground.",
+      "image": "",
+      "alt": "",
+      "order": 6
+    }
+  ]
+}

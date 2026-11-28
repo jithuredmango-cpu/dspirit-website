@@ -1,0 +1,8 @@
+{
+  "items": [
+    {"title":"Branding","description":"Brand strategy · Naming · Logo design · Visual identity · Brand guidelines · Stationery · Brand systems","details":"Identity systems that give your business a clear, recognizable voice and visual character.","order":1},
+    {"title":"Packaging","description":"Packaging design · Label design · Product systems · Print-ready artwork · Mockups · Shelf presence","details":"Packaging designed for clarity, distinction, shelf presence and production-ready delivery.","order":2},
+    {"title":"Website Development","description":"Website design · Responsive development · Landing pages · E-commerce · UI/UX · Web experiences","details":"Fast, responsive and accessible web experiences, designed around your business goals.","order":3},
+    {"title":"Social Media Marketing","description":"Content strategy · Creative design · Reels · Social campaigns · Paid ads · Page management · Monthly content","details":"A consistent social presence built with content planning, creative production and campaign support.","order":4}
+  ]
+}

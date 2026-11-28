@@ -1,0 +1,75 @@
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/YOUR-WEBSITE-REPOSITORY
+  branch: main
+  # GitHub OAuth authentication must be configured for the CMS backend.
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+site_url: "https://YOUR-WEBSITE-DOMAIN"
+logo_url: "/images/admin-logo.png"
+locale: "en"
+collections:
+  - name: "portfolio"
+    label: "Portfolio Projects"
+    files:
+      - label: "Portfolio projects"
+        name: "projects"
+        file: "content/portfolio.json"
+        fields:
+          - label: "Projects"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Project title", name: "title", widget: "string" }
+              - { label: "Category", name: "category", widget: "select", options: ["identity", "packaging", "digital", "campaign"] }
+              - { label: "Project type / services", name: "type", widget: "string" }
+              - { label: "Short description", name: "description", widget: "text" }
+              - { label: "Project image", name: "image", widget: "image", required: false }
+              - { label: "Image alt text", name: "alt", widget: "string", required: false }
+              - { label: "Sort order", name: "order", widget: "number", default: 100 }
+  - name: "services"
+    label: "Services"
+    files:
+      - label: "Services Content"
+        name: "services"
+        file: "content/services.json"
+        fields:
+          - label: "Services list"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Service title", name: "title", widget: "string" }
+              - { label: "Short description", name: "description", widget: "text" }
+              - { label: "Details", name: "details", widget: "text", required: false }
+              - { label: "Display order", name: "order", widget: "number", default: 1 }
+  - name: "clients"
+    label: "Client Logos"
+    files:
+      - label: "Clients"
+        name: "clients"
+        file: "content/clients.json"
+        fields:
+          - label: "Client list"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Client name", name: "name", widget: "string" }
+              - { label: "Logo", name: "logo", widget: "image", required: false }
+              - { label: "Website URL (optional)", name: "url", widget: "string", required: false }
+              - { label: "Display order", name: "order", widget: "number", default: 1 }
+  - name: "settings"
+    label: "Website SEO & Contact Settings"
+    files:
+      - label: "Site settings"
+        name: "settings"
+        file: "content/settings.json"
+        fields:
+          - { label: "Studio name", name: "studio_name", widget: "string" }
+          - { label: "SEO title", name: "seo_title", widget: "string" }
+          - { label: "SEO description", name: "seo_description", widget: "text" }
+          - { label: "Contact email", name: "email", widget: "string" }
+          - { label: "Contact phone", name: "phone", widget: "string", required: false }
+          - { label: "Location", name: "location", widget: "string", required: false }
+          - { label: "Instagram URL", name: "instagram", widget: "string", required: false }
+          - { label: "Behance URL", name: "behance", widget: "string", required: false }
