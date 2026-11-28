@@ -6,7 +6,7 @@ backend:
 
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
-site_url: "https://YOUR-WEBSITE-DOMAIN"
+site_url: "https://dspirit.in"
 logo_url: "/images/admin-logo.png"
 locale: "en"
 collections:
