@@ -72,6 +72,8 @@
         document.getElementById('modal-type').textContent=card.dataset.type; document.getElementById('modal-desc').textContent=card.dataset.desc; modal.showModal();
       }));
       applyFilter(currentFilter);
+      // Hand the CMS-generated cards to the reveal-on-scroll observer; without this they stay at opacity 0.
+      observeReveal(newCards);
       serviceItems = [...document.querySelectorAll('.service-item')]; serviceItems.forEach(item=>item.addEventListener('toggle',()=>{if(item.open)serviceItems.forEach(other=>{if(other!==item)other.open=false;});}));
       // Reinitialize the client paging state for the CMS-generated groups.
       clientPageList = [...(document.getElementById('client-pages')?.querySelectorAll('.client-page')||[])]; clientPage=0; setClientPage(0);
@@ -125,13 +127,20 @@
   modal?.addEventListener('click', event => { if (event.target === modal) modal.close(); });
 
   // Subtle reveal-on-scroll; gracefully defaults to visible without JS/observer support.
+  let revealObserver = null;
   if ('IntersectionObserver' in window) {
     document.documentElement.classList.add('js-ready');
-    const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (entry.isIntersecting) { entry.target.classList.add('in-view'); observer.unobserve(entry.target); }
+    revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('in-view'); revealObserver.unobserve(entry.target); }
     }), { threshold: .08 });
-    cards.forEach(card => observer.observe(card));
   }
+  function observeReveal(list) {
+    list.forEach(card => {
+      if (revealObserver) revealObserver.observe(card);
+      else card.classList.add('in-view');
+    });
+  }
+  observeReveal(cards);
 
   // Custom cursor only on precise desktop pointers.
   const cursor = document.querySelector('.cursor');
