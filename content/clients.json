@@ -1,12 +1,52 @@
 {
   "items": [
-    {"name":"EVERYDAY®","logo":"","url":"","order":1},
-    {"name":"Morrow","logo":"","url":"","order":2},
-    {"name":"WAVE CO.","logo":"","url":"","order":3},
-    {"name":"little / local","logo":"","url":"","order":4},
-    {"name":"FORMA","logo":"","url":"","order":5},
-    {"name":"Olive & Oak","logo":"","url":"","order":6},
-    {"name":"COMMON GROUND.","logo":"","url":"","order":7},
-    {"name":"bright side","logo":"","url":"","order":8}
+    {
+      "name": "D Spirit",
+      "logo": "",
+      "url": "",
+      "order": 1
+    },
+    {
+      "name": "Morrow",
+      "logo": "",
+      "url": "",
+      "order": 2
+    },
+    {
+      "name": "WAVE CO.",
+      "logo": "",
+      "url": "",
+      "order": 3
+    },
+    {
+      "name": "little / local",
+      "logo": "",
+      "url": "",
+      "order": 4
+    },
+    {
+      "name": "FORMA",
+      "logo": "",
+      "url": "",
+      "order": 5
+    },
+    {
+      "name": "Olive & Oak",
+      "logo": "",
+      "url": "",
+      "order": 6
+    },
+    {
+      "name": "COMMON GROUND.",
+      "logo": "",
+      "url": "",
+      "order": 7
+    },
+    {
+      "name": "bright side",
+      "logo": "",
+      "url": "",
+      "order": 8
+    }
   ]
 }
