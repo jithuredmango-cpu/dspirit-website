@@ -64,3 +64,9 @@
 .client-grid img { max-width:100%; max-height:54px; width:auto; height:auto; object-fit:contain; display:block; margin:auto; }
 .modal-project-image.cms-project-image { aspect-ratio:auto; min-height:0; height:auto; width:100%; background:transparent; }
 .modal-project-image.cms-project-image img { width:100%; height:auto; max-height:75dvh; object-fit:contain; display:block; }
+
+/* Mobile-first portfolio landing: skip the intro/hero and show selected work immediately. */
+@media (max-width:650px){
+  .intro{display:none !important;}
+  .work-section{padding-top:18px;}
+}

@@ -1,12 +1,12 @@
 backend:
   name: github
-  repo: jithuredmango-cpu/dspirit-website
+  repo: YOUR-GITHUB-USERNAME/YOUR-WEBSITE-REPOSITORY
   branch: main
   # GitHub OAuth authentication must be configured for the CMS backend.
 
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
-site_url: "https://dspirit.in"
+site_url: "https://YOUR-WEBSITE-DOMAIN"
 logo_url: "/images/admin-logo.png"
 locale: "en"
 collections:
